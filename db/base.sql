@@ -25,7 +25,7 @@ CREATE TABLE Cliente (
   Telefono VARCHAR(20),
   Direccion VARCHAR(255),
   Correo VARCHAR(100),
-  contrasena VARCHAR(255) NOT NULL -- Campo nuevo para la contraseña (debería guardarse hasheada)
+  contrasena VARCHAR(255) NOT NULL   
 );
 
 --
@@ -41,7 +41,7 @@ CREATE TABLE Empleado (
   Telefono VARCHAR(20),
   Salario DECIMAL(10, 2),
   Correo VARCHAR(100),
-  contrasena VARCHAR(255) NOT NULL -- Campo nuevo para la contraseña (debería guardarse hasheada)
+  contrasena VARCHAR(255) NOT NULL 
 );
 
 --
